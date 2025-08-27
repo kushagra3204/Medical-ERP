@@ -20,7 +20,7 @@ The goal is to build an **industry-standard ERP** tailored for small and medium-
 
 2. Create a new branch for your feature or fix:
    ```bash
-   git checkout -b <branch-name(github_username)>
+   git checkout -b <github_username>
    ```
 
 3. Make your changes in this branch.
@@ -29,7 +29,7 @@ The goal is to build an **industry-standard ERP** tailored for small and medium-
 
 5. Push the branch to the remote repository:
    ```bash
-   git push origin <branch-name(github_username)>
+   git push origin <github_username>
    ```
 
 6. Create a Pull Request (PR) for review and collaboration.
