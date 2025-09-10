@@ -1,0 +1,9 @@
+# For get_all_medicine_data_1mg.py
+pandas
+beautifulsoup4
+selenium
+lxml
+
+# For generating barcode
+python-barcode
+pillow

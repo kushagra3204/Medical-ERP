@@ -39,3 +39,9 @@
 - Smart substitution suggestion, if a brand is not available, suggest generic alternatives
 
 - A feature to run it concurrently with another software which pharmacist is using currently as they will not completely replace the software at that time or at a glance
+
+- After purchasing the medicine the user data should be stored like mobile number and from it can extend to whatsapp purchasing of medicine from local shop and a feature of ordering and check stock of medicine from whatsapp. also insights of regular medicine taker and reminder of purchasing if got a pattern when is approx buying time.
+
+- a feature of mobile barcode scanner, so no need of original barcode scanner, can test from mobile in realtime.
+
+- 
