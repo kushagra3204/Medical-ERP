@@ -44,4 +44,4 @@
 
 - a feature of mobile barcode scanner, so no need of original barcode scanner, can test from mobile in realtime.
 
-- 
+- Design an Algo to determine which medicine shops are nearby and if not which are closest and are selling at low price.
