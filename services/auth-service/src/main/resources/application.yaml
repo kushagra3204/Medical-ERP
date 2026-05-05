@@ -1,0 +1,50 @@
+server:
+  port: 8002
+
+spring:
+  application:
+    name: auth-service
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  cloud:
+    openfeign:
+      client:
+        config:
+          default:
+            connectTimeout: 5000
+            readTimeout: 5000
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/medorchest.auth_db
+    username: postgres
+    password: Kushagra
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+app:
+  jwt:
+    secret: s+/8XljIqQUeYsoIrZ+nRPk3wlvqmtH9LDXIb5H6fQM=
+    access-token-expiry: 900        # 15 minutes in seconds
+    refresh-token-expiry: 604800    # 7 days in seconds
+    reset-token-expiry: 600         # 10 minutes in seconds
+    registration-token-expiry: 600  # 10 minutes in seconds
+
+  service-token: NHCkJZ2F1lYaFssaI5fcuL2csaBybwFnfkf6CY2QljU=
+
+  cookie:
+    secure: false
